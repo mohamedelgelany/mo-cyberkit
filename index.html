@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101019">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CyberKit">
+<meta name="description" content="A privacy-first cybersecurity toolkit for your phone.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; connect-src 'self' https://ipapi.co; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<title>Mo CyberKit</title>
+</head>
+<body>
+<div class="shell">
+<header class="top"><div class="brand"><img src="./icons/icon-192.png" alt=""><div><b>Mo <span>CyberKit</span></b><small data-t="subtitle">أدوات الأمان الرقمي</small></div></div><div class="top-actions"><span id="connection" class="connection"></span><button id="language" class="ghost" aria-label="Switch language">EN</button></div></header>
+<main id="main">
+<section id="home">
+<div class="hero"><div class="eyebrow"><span class="dot"></span> <span data-t="local">خصوصيتك أولاً</span></div><h1 data-t="hero">أمانك الرقمي<br>في جيبك.</h1><p data-t="intro">مجموعة أدوات عملية لفحص الروابط والتشفير وإدارة خصوصيتك، مباشرة من جهازك.</p><button class="primary" id="install" data-t="install">ثبّت التطبيق على الآيفون</button></div>
+<div class="metrics"><div><strong>10</strong><small data-t="tools">أدوات</small></div><div><strong>AES</strong><small data-t="encryption">تشفير محلي</small></div><div><strong>0</strong><small data-t="accounts">حسابات مطلوبة</small></div></div>
+<div class="section-head"><h2 data-t="toolbox">صندوق الأدوات</h2><span data-t="choose">اختر أداة للبدء</span></div>
+<div id="cards" class="cards"></div>
+</section>
+<section id="detail" hidden><button id="back" class="ghost back" data-t="back">← العودة للأدوات</button><div class="detail-heading"><div id="tool-icon" class="tile-icon"></div><div><h1 id="tool-title"></h1><p id="tool-desc"></p></div></div><div id="tool-body" class="panel"></div><p id="tool-limit" class="notice"></p></section>
+<section id="settings" hidden><h1 data-t="settings">الإعدادات</h1><div class="panel"><h2 data-t="privacy">خصوصية التطبيق</h2><p data-t="privacyText">لا توجد تحليلات استخدام أو تسجيل دخول. كل الأدوات محلية باستثناء فحص IP الذي ترسل طلبه بنفسك.</p><button id="clear" class="danger" data-t="clear">حذف البيانات المحلية</button><p id="settings-status" role="status"></p></div><div class="panel"><h2 data-t="about">حول التطبيق</h2><p>Mo CyberKit · v1.0.0</p><p data-t="aboutText">مشروع تعليمي مفتوح المصدر. ليس بديلاً عن أدوات الأمان المدققة.</p><button id="install2" class="primary" data-t="install">ثبّت التطبيق على الآيفون</button></div></section>
+</main>
+<nav class="bottom" aria-label="Navigation"><button id="nav-home" class="active"><span>⌂</span><span data-t="home">الرئيسية</span></button><button id="nav-tools"><span>▦</span><span data-t="toolbox">صندوق الأدوات</span></button><button id="nav-settings"><span>⚙</span><span data-t="settings">الإعدادات</span></button></nav>
+</div>
+<dialog id="install-dialog"><div class="dialog-top"><h2 data-t="install">ثبّت التطبيق على الآيفون</h2><button id="close-dialog" class="ghost" aria-label="Close">×</button></div><ol><li data-t="step1">افتح الموقع في Safari عبر HTTPS.</li><li data-t="step2">اضغط على مشاركة (Share).</li><li data-t="step3">اختر Add to Home Screen ثم Add.</li></ol><p data-t="offlineInfo">بعد فتح التطبيق مع اتصال بالإنترنت وتحميله لأول مرة، يمكن استخدام أغلب الأدوات دون إنترنت.</p></dialog>
+<script src="./crypto.js"></script><script src="./app.js"></script>
+</body></html>
